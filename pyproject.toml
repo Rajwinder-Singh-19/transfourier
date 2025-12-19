@@ -1,0 +1,11 @@
+[project]
+name = "transfourier"
+version = "0.1.2"
+description = "Fast Fourier Transform library in C++"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "meson>=1.10.0",
+    "ninja>=1.13.0",
+]
